@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. Consider using the newer [Vecerdi.CommandPalette](https://github.com/TeodorVecerdi/Vecerdi.CommandPalette) (Unity 7+).
+
 # Command Palette
 On its own Command Palette doesn't do much besides displaying a window.  
 There are samples included that showcase how to develop plugins for Command Palette.
